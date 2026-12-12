@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: Please use this citation when referencing the material in this repository.
+title: Thomas Jarvis project portfolio
+authors:
+- family-names: Jarvis
+  given-names: Thomas D.
+  affiliation: JE Horizon LLC
+  website: https://jehorizon.com
+repository-code: https://github.com/thron-j/thron-j.github.io
+url: https://thron-j.github.io/
+license:
+- Apache-2.0
+- CC-BY-4.0
